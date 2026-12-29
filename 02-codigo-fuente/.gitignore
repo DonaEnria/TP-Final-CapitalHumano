@@ -1,0 +1,21 @@
+# Maven / Java
+target/
+*.class
+*.log
+*.tmp
+cp.txt
+maven-javafx.log
+
+# IDEs
+.vscode/*
+!.vscode/launch.json
+!.vscode/tasks.json
+.idea/
+*.iml
+
+# OS / secretos locales
+.DS_Store
+Thumbs.db
+*.env
+*.key
+*.dump
